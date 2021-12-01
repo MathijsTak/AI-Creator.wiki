@@ -1,4 +1,3 @@
-# First startup
 When first starting the program you are required to give your training data in csv form. This is required otherwise PySimpleGUI can't create the [checkboxes](https://blank.page/) for the input data
 ## Select data
 ![Startup window.png](https://raw.githubusercontent.com/MathijsTak/Pacemaker-ai/main/wiki%20pictures/Startup%20window.png)
