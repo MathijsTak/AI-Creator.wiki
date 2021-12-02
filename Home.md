@@ -1,12 +1,3 @@
 Welcome to the Pacemaker-ai wiki!
-- [First startup](first-startup)
-   - [Select data](https://github.com/MathijsTak/Pacemaker-ai/wiki/First-startup#select-data)
-- [Main window](https://github.com/MathijsTak/Pacemaker-ai/wiki/Main-window#menu-bar)
-   - [File](https://github.com/MathijsTak/Pacemaker-ai/wiki/Main-window#file)
-      - [New File](https://github.com/MathijsTak/Pacemaker-ai/wiki/Main-window#new-file)
-      - [Open](https://github.com/MathijsTak/Pacemaker-ai/wiki/Main-window#open)
-      - [Save](https://github.com/MathijsTak/Pacemaker-ai/wiki/Main-window#save)
-      - [Close](https://github.com/MathijsTak/Pacemaker-ai/wiki/Main-window#close)
-   - [Settings](https://github.com/MathijsTak/Pacemaker-ai/wiki/Main-window#settings)
-      - [Theme](https://github.com/MathijsTak/Pacemaker-ai/wiki/Main-window#theme)
-      - [Other Settings](https://github.com/MathijsTak/Pacemaker-ai/wiki/Main-window#other-settings)
+
+- [How to add a dataset to settings.json](settings.json)
